@@ -1,0 +1,25 @@
+[project]
+name = "tf03"
+version = "0.1.0"
+description = "A simple Python project scaffold"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Your Name" }
+]
+license = { text = "MIT" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License"
+]
+dependencies = [
+  "openpyxl>=3.1.0"
+]
+
+[project.scripts]
+tf03 = "tf03.cli:main"
+
+[tool.pytest]
+minversion = "7.0"
+addopts = ["-q"]
